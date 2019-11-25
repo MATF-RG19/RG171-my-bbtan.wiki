@@ -2,7 +2,7 @@ Nedelja 1.
 
 Poceo sam rad na projektu. Napravio prozor sa jednim kvadraticem.
 
-
+![Nedelja 1.](https://github.com/MATF-RG19/RG171-my-bbtan/blob/master/Izgled%20projekta/Nedelja1.png)
 
 Nedelja 2.
 
