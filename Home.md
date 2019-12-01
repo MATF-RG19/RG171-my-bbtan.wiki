@@ -16,3 +16,4 @@ Napravio sam lopticu i nasumican broj kvadratica koji se pojavljuje u gornjem de
 
 ![Nedelja 3.(pre pocetka igre)](https://github.com/MATF-RG19/RG171-my-bbtan/blob/master/Izgled%20projekta/Nedelja3_pre_pocetka_igre.png)
 
+![Nedelja 3.(u toku igre)](https://github.com/MATF-RG19/RG171-my-bbtan/blob/master/Izgled%20projekta/Nedelja3_u_toku_igre.png)
