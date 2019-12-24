@@ -17,3 +17,11 @@ Napravio sam lopticu i nasumican broj kvadratica koji se pojavljuje u gornjem de
 ![Nedelja 3.(pre pocetka igre)](https://github.com/MATF-RG19/RG171-my-bbtan/blob/master/Izgled%20projekta/Nedelja3_pre_pocetka_igre.png)
 
 ![Nedelja 3.(u toku igre)](https://github.com/MATF-RG19/RG171-my-bbtan/blob/master/Izgled%20projekta/Nedelja3_u_toku_igre.png)
+
+Nedelja 6.
+
+Prebacivanje kompletnog projekta u 3D. Umesto kvadrata koristimo kocke, logika ostaje veoma slicna. Obradjene su kolizije, ali ne u potpunosti(postoje bagovi).
+
+Nedelja 7.
+
+Dodata linija koja oznacava vektor pravca i pomocu koje ce korisnik birati u kom pravcu ce leteti loptica koju ispaljuje. Dodate teksture i semafor na kom se ispisuje skor. Logika potpuno resena, ne bi trebalo da ima bagova. Ostalo je jos da se srede teksture i semafor, kao i da se dodaju jos po neki sitni detalji.
