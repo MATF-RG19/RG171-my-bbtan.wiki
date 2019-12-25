@@ -25,3 +25,5 @@ Prebacivanje kompletnog projekta u 3D. Umesto kvadrata koristimo kocke, logika o
 Nedelja 7.
 
 Dodata linija koja oznacava vektor pravca i pomocu koje ce korisnik birati u kom pravcu ce leteti loptica koju ispaljuje. Dodate teksture i semafor na kom se ispisuje skor. Logika potpuno resena, ne bi trebalo da ima bagova. Ostalo je jos da se srede teksture i semafor, kao i da se dodaju jos po neki sitni detalji.
+
+Detalji i strukture sredjeni.
