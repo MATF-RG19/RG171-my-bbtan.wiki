@@ -1,4 +1,4 @@
-Skrinsotovi projekta tokom svake nedelje nalaze se u folderu 'izgled_projekta' .
+Skrinsotovi projekta tokom svake nedelje nalaze se u folderu 'Izgled projekta' .
 
 Nedelja 1. 
 
