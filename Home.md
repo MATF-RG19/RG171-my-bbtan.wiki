@@ -30,5 +30,5 @@ Dodata linija koja oznacava vektor pravca i pomocu koje ce korisnik birati u kom
 
 Nedelja 8.
 
-Detalji i teksture sredjeni. Kod iskomentarisan. Dodata uputstva za instalaciju i komande igre u READEME fajl.
+Detalji i teksture sredjeni. Kod iskomentarisan. Dodata uputstva za instalaciju i komande igre u README.md fajl.
 Igrica istestirana vise puta, do sad maksimalni skor 28, sve radi kako treba.
